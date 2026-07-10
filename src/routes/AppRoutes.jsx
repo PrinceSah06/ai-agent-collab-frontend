@@ -14,7 +14,7 @@ function AppRoutes() {
     <Route path='/'  element={<UserAuth><Home/></UserAuth>}></Route>
     <Route path='/login'  element={<Login/>}></Route>
     <Route path='/register'  element={<Register/>}></Route>
-    <Route path='/project'  element={<Project/>}></Route>
+    <Route path='/project'  element={<UserAuth><Project/></UserAuth>}></Route>
   </Routes>
   </BrowserRouter>
   )

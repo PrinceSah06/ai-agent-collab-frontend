@@ -57,8 +57,6 @@ const Project = () => {
   const [iframeUrl, setIframeUrl] = useState(null);
 
   const [runProcess, setRunProcess] = useState(null);
-console.log(JSON.stringify(user));
-
 
   const handleUserClick = (id) => {
     setSelectedUserId((prevSelectedUserId) => {
@@ -234,8 +232,6 @@ const handler= (data) => {
                   msg?.sender?._id == user._id.toString() && "ml-auto"
                 }  message flex flex-col p-2 bg-slate-50 w-fit rounded-md`}
               >
-                {console.log('currentUserId:', user._id, 'senderId:')}
-                {console.log(`msg is ${msg}  and sender is ${msg.sender}   userid id ::${user._id}    `)}
                 <small className="opacity-65 text-xs">{msg.sender.email}</small>
                 <div className="text-sm">
                   {msg?.sender?._id === "ai" ? (
